@@ -1,23 +1,20 @@
-# CRM Clientes
+# CRM Clientes (protótipo de estudo)
 
-Sistema CRM completo para gerenciamento de clientes, autenticação e controle de permissões.
+Protótipo de CRM com API em Django REST Framework e painel em React + TypeScript.
 
-## Tecnologias
+**Stack:** Django · Django REST Framework · React · TypeScript · Docker
 
-- Django
-- Django REST Framework
-- React.js
-- TypeScript
-- PostgreSQL
-- Docker
+## Implementado
 
-## Funcionalidades
+- Modelo `Cliente` (nome, e-mail único, telefone, empresa)
+- CRUD completo de clientes via `ModelViewSet` em `/clientes/`
+- Painel React que lista os clientes consumindo a API
 
-- Cadastro de clientes
-- Autenticação JWT
-- Controle de permissões
-- Dashboard administrativo
-- CRUD completo
+## Em andamento
+
+- Autenticação JWT (`djangorestframework-simplejwt` já incluído nas dependências)
+- Usuários e controle de permissões
+- Troca do SQLite pelo PostgreSQL do `docker-compose`
 
 ## Autor
 
